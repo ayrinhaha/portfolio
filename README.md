@@ -1,101 +1,107 @@
-# Irene Mae Pingol | Personal Portfolio
+# My Dynamic Portfolio — A Responsive, JSON-Driven Personal Website
 
 ## Overview
 
-This project is a responsive personal portfolio website developed as part of my Web Development coursework. It showcases my background, technical skills, academic projects, certifications, and educational journey while demonstrating modern front-end web development practices.
+A responsive personal portfolio website developed for Web Development. This project showcases my profile, skills, projects, certifications, and educational background while applying modern front-end development practices.
 
-The website is built using semantic HTML, modern CSS, and vanilla JavaScript, with portfolio content dynamically loaded from a JSON file.
+The website uses HTML, CSS, JavaScript, and JSON to dynamically load repeatable content such as skills, projects, certifications, and education entries.
 
 ---
 
 ## Features
 
-* Responsive design for mobile, tablet, and desktop devices
-* Mobile navigation menu
-* Smooth scrolling navigation
-* Active navigation highlighting
-* Dynamic loading of portfolio data using JSON
-* Skills showcase
-* Featured projects with external links
-* Certifications section
-* Educational background
-* Contact form
-* Modern animations and interactive user interface
+- Responsive design for mobile, tablet, and desktop
+- Mobile-friendly navigation menu
+- JSON-driven dynamic content rendering
+- Skills, projects, certifications, and education sections
+- Interactive UI animations and hover effects
+- Semantic HTML structure
+- Responsive layouts using Flexbox and CSS Grid
 
 ---
 
 ## Technologies Used
 
-* HTML5
-* CSS3
-* JavaScript (ES6)
-* JSON
-* Google Fonts
+- HTML5
+- CSS3
+- JavaScript 
+- JSON
+- Google Fonts
 
 ---
 
 ## Project Structure
-
-```text
 portfolio/
 │
 ├── index.html
 ├── README.md
 │
 ├── css/
-│   └── style.css
+│ └── style.css
 │
 ├── js/
-│   └── script.js
+│ └── script.js
 │
 ├── data/
-│   └── data.json
+│ └── data.json
 │
 └── assets/
-    ├── profile.png
-    ├── projects/
-    │   ├── suiteness-project.jpg
-    │   ├── finance-tracker-project.png
-    │   ├── buildweb-project.png
-    │   ├── rps-project.jpg
-    │   └── dsa-project.png
-    │
-    └── certificates/
-        ├── dost-scholar-certificate.png
-        └── vibecoding-certificate.png
-```
+├── profile.png
+├── projects/
+└── certificates/
+
 
 ---
 
-## How to Run
+## JSON Integration
 
-1. Download or clone the repository.
-2. Open the project folder using Visual Studio Code.
-3. Install and run the **Live Server** extension.
-4. Open `index.html` using Live Server.
-5. Explore the portfolio in your web browser.
+Portfolio data is stored in `data/data.json` and loaded using JavaScript `fetch()`.
+
+Dynamic sections:
+- Skills
+- Projects
+- Certifications
+- Education
+
+Adding new entries to the JSON file automatically generates new content without changing the HTML.
 
 ---
 
 ## Website Sections
 
-* Home
-* About
-* Skills
-* Projects
-* Certifications
-* Education
-* Contact
+- Home / Introduction
+- About Me
+- Skills
+- Projects
+- Certifications
+- Education
+- Contact
 
+---
+
+## How to Run
+
+### Local Development (Live Server)
+
+1. Clone or download the repository.
+2. Open the project folder in Visual Studio Code.
+3. Install and run the **Live Server** extension.
+4. Open `index.html` using Live Server.
+
+### Online Deployment (GitHub Pages)
+
+The portfolio is deployed using GitHub Pages.
+
+Live Website:
+
+https://ayrinhaha.github.io/portfolio/
 ---
 
 ## Author
 
-**Irene Mae Pingol**
-
-Bachelor of Science in Information Technology
-
-Lorma Colleges
+**Irene Mae Pingol**  
+Bachelor of Science in Information Technology  
+Lorma Colleges  
 
 GitHub: https://github.com/ayrinhaha
 
@@ -103,4 +109,4 @@ GitHub: https://github.com/ayrinhaha
 
 ## License
 
-This project was developed for educational purposes and personal portfolio presentation.
+This project was created for educational purposes and personal portfolio presentation.
