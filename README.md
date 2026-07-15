@@ -30,29 +30,6 @@ The website uses HTML, CSS, JavaScript, and JSON to dynamically load repeatable 
 
 ---
 
-## Project Structure
-portfolio/
-│
-├── index.html
-├── README.md
-│
-├── css/
-│ └── style.css
-│
-├── js/
-│ └── script.js
-│
-├── data/
-│ └── data.json
-│
-└── assets/
-├── profile.png
-├── projects/
-└── certificates/
-
-
----
-
 ## JSON Integration
 
 Portfolio data is stored in `data/data.json` and loaded using JavaScript `fetch()`.
