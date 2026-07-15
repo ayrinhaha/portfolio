@@ -1,0 +1,115 @@
+{
+    "skills": [
+        {
+            "title": "HTML5",
+            "description": "Semantic and accessible web structure."
+        },
+        {
+            "title": "CSS3",
+            "description": "Responsive layouts, Flexbox, Grid, and animations."
+        },
+        {
+            "title": "JavaScript",
+            "description": "Interactive user interfaces using vanilla JavaScript."
+        },
+        {
+            "title": "Java",
+            "description": "Object-oriented programming, GUI, and networking."
+        },
+        {
+            "title": "Figma",
+            "description": "UI/UX wireframes, prototypes, and design systems."
+        },
+        {
+            "title": "Git & GitHub",
+            "description": "Version control and project collaboration."
+        }
+    ],
+    "projects": [
+        {
+            "category": "UI/UX DESIGN",
+            "title": "SuiteNess",
+            "image": "assets/projects/suiteness-project.jpg",
+            "description": "A hotel reservation website prototype created in Figma, emphasizing user-centered design, responsive interfaces, accessibility, and a seamless booking experience.",
+            "tech": "Figma • UI/UX Design • Prototyping",
+            "button": "View on Figma",
+            "link": "https://www.figma.com/design/8jikwRxj0D8VGCaPVTbDue/suiteness?node-id=0-1&p=f&t=LK1a3peNZhbl3csr-0"
+        },
+        {
+            "category": "SOFTWARE DEVELOPMENT",
+            "title": "Utang na Loob: Finance Vault Tracker",
+            "image": "assets/projects/finance-tracker-project.png",
+            "description": "A Java-based finance management system designed to track budgets, expenses, and tuition payments using JSON persistence and multithreading.",
+            "tech": "Java • OOP • JSON • Multithreading",
+            "button": "View on GitHub",
+            "link": "https://github.com/ayrinhaha/compro2/tree/main/finals"
+        },
+        {
+            "category": "WEB DEVELOPMENT",
+            "title": "BuildWeb Responsive Landing Page",
+            "image": "assets/projects/buildweb-project.png",
+            "description": "A responsive landing page developed with semantic HTML, modern CSS, and JavaScript for multiple screen sizes.",
+            "tech": "HTML5 • CSS3 • JavaScript • Responsive Design",
+            "button": "View on GitHub",
+            "link": "https://github.com/ayrinhaha/webdev1-2026/tree/main/activity11"
+        },
+        {
+            "category": "NETWORKING",
+            "title": "Rock Paper Scissors Multiplayer",
+            "image": "assets/projects/rps-project.jpg",
+            "description": "Java multiplayer game demonstrating socket programming, client-server communication, user authentication, and object-oriented programming.",
+            "tech": "Java • Socket Programming • OOP",
+            "button": "View on GitHub",
+            "link": "https://github.com/ayrinhaha/compro2/tree/main/midterm_lab/demo"
+        },
+        {
+            "category": "DATA STRUCTURES",
+            "title": "Data Structures Laboratory Projects",
+            "image": "assets/projects/dsa-project.png",
+            "description": "Java laboratory applications demonstrating arrays, stacks, queues, file handling, and object-oriented programming.",
+            "tech": "Java • Arrays • Stacks • Queues • File I/O",
+            "button": "View Repository",
+            "link": "https://github.com/ayrinhaha/datsfalse/tree/main/dsa%20final%20proj"
+        }
+    ],
+    "certifications": [
+        {
+            "title": "DOST RA 7687 Undergraduate Scholarship",
+            "image": "assets/certificates/dost-scholar-certificate.png",
+            "description": "Awarded after successfully qualifying for the DOST-SEI Undergraduate Scholarship Program.",
+            "year": "Since 2025"
+        },
+        {
+            "title": "OpenXAI Foundations: Vibe Coding Workshop",
+            "image": "assets/certificates/vibecoding-certificate.png",
+            "description": "Online workshop focused on AI-assisted software development and modern coding workflows.",
+            "year": "2026"
+        }
+    ],
+    "education": [
+        {
+            "school": "Lorma Colleges",
+            "program": "Bachelor of Science in Information Technology",
+            "year": "2025 - Present",
+            "description": "Currently pursuing a bachelor's degree in Information Technology, focusing on software development, web development, networking, and database systems."
+        },
+        {
+            "school": "Bacnotan National High School",
+            "program": "Senior High School - STEM",
+            "year": "2023 - 2025",
+            "description": "Completed the Science, Technology, Engineering, and Mathematics (STEM) strand, developing strong analytical and problem-solving skills."
+        },
+        {
+            "school": "Stella Maris Academy",
+            "program": "Junior High School",
+            "year": "2019 - 2023",
+            "description": "Completed junior high school while building a strong academic foundation and developing problem-solving and communication skills."
+        },
+        {
+            "school": "Galongen Elementary School",
+            "program": "Elementary Education",
+            "year": "2013 - 2019",
+            "description": "Completed elementary education with a strong foundation in academics, leadership, and extracurricular participation."
+        }
+    ]
+}
