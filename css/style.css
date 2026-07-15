@@ -1307,6 +1307,12 @@ p {
 
 }
 
+.certification-card a {
+
+    display: block;
+
+}
+
 .certificate-thumbnail {
 
     width: 100%;
@@ -1317,11 +1323,13 @@ p {
 
     border-bottom: 1px solid var(--border);
 
-    transition: var(--transition);
+    cursor: pointer;
+
+    transition: transform .3s ease;
 
 }
 
-.certification-card:hover .certificate-thumbnail {
+.certification-card a:hover .certificate-thumbnail {
 
     transform: scale(1.03);
 
@@ -1372,6 +1380,22 @@ p {
     font-size: .85rem;
 
     font-weight: 600;
+
+}
+
+.certificate-buttons {
+
+    margin-top: 1.5rem;
+
+}
+
+.certificate-buttons a {
+
+    display: flex;
+
+    justify-content: center;
+
+    width: 100%;
 
 }
 

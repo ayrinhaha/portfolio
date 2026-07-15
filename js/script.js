@@ -177,23 +177,24 @@ function loadCertifications(certifications) {
 
                 <div class="certification-content">
 
-                    <h3>
+                    <h3>${cert.title}</h3>
 
-                        ${cert.title}
+                    <p>${cert.description}</p>
 
-                    </h3>
+                    <span class="cert-year">${cert.year}</span>
 
-                    <p>
+                    <div class="certificate-buttons">
 
-                        ${cert.description}
+                        <a href="${cert.image}"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-primary">
 
-                    </p>
+                            View Certificate
 
-                    <span class="cert-year">
+                        </a>
 
-                        ${cert.year}
-
-                    </span>
+                    </div>
 
                 </div>
 
